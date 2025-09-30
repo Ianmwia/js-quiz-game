@@ -1,4 +1,10 @@
+/*
 function topics(){
+    let category = prompt('choose a topic : math, science or general knowledge');
+    return category
+}
+*/
+const topics = () =>{
     let category = prompt('choose a topic : math, science or general knowledge');
     return category
 }
